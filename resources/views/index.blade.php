@@ -1,9 +1,194 @@
-@extends('templates.base::layouts.master')
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Head Start</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap">
+    <link rel="stylesheet" href="{{ template_asset('css/tony.css') }}">
+</head>
+<body class="Tony">
+    <header class="site-header">
+        <div class="wrap">
+            <a class="wordmark" href="#top">Head Start.</a>
+            <nav class="nav" aria-label="Primary">
+                <a href="#top">Home</a>
+                <a href="#futures">Futures</a>
+                <a href="#about">About us</a>
+                <a href="#contact">Contact</a>
+                <a href="#signup">Sign Up</a>
+            </nav>
+            <a class="btn btn-black" href="#pricing">Get Pro</a>
+        </div>
+    </header>
 
-@section('content')
+    <main id="top">
+        <section class="hero">
+            <div class="wrap hero-grid">
+                <div class="hero-copy">
+                    <p class="pill"><b>NEW</b> Get 15% discount for new member</p>
+                    <h1>Creative Ideas, What we are Adorning</h1>
+                    <p class="muted">We are a specialist agency in manufacturing design for personal and corporate brands</p>
+                    <a class="btn btn-black" href="#signup">Get Started</a>
+                </div>
+                <div class="ring" aria-hidden="true">
+                    <span class="blob b1"></span>
+                    <span class="blob b2"></span>
+                    <span class="blob b3"></span>
+                    <span class="blob b4"></span>
+                    <span class="blob b5"></span>
+                    <span class="blob b6"></span>
+                    <div class="idea-card">
+                        <article>UX Design</article>
+                        <article>UI Design</article>
+                        <article>Custom Cloud</article>
+                        <article>Brounding</article>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-    <div class="edit" data-layout-container field="content" rel="content">
-        @include('templates.tony::partials.conference')
-    </div>
+        <section class="help" id="futures">
+            <div class="wrap">
+                <h2>We can help you from design to production.</h2>
+                <div class="steps">
+                    <article class="step">
+                        <div class="mark mark-a" aria-hidden="true">+</div>
+                        <h3>Explore</h3>
+                        <p>We shape brands through exploration and investigation, applying in-depth research challange assumptions at turn.</p>
+                    </article>
+                    <article class="step">
+                        <div class="mark mark-b" aria-hidden="true">+</div>
+                        <h3>Design</h3>
+                        <p>Our design approach is to simplyfy. We embrace the joy that comes from making something easy.</p>
+                    </article>
+                    <article class="step">
+                        <div class="mark mark-c" aria-hidden="true">+</div>
+                        <h3>Build</h3>
+                        <p>Usng the latest technologies, we build with efficiency and skill, creating flexible solutions that grow.</p>
+                    </article>
+                </div>
+                <a class="btn btn-line center-btn" href="#signup">Get Started</a>
+            </div>
+        </section>
 
-@endsection
+        <section class="network" id="about">
+            <div class="wrap split">
+                <div>
+                    <h2>Design Agency Network</h2>
+                    <p class="muted">We are a specialist agency in manufacturing design for personal and corporate brands</p>
+                    <a class="link" href="#contact">Learn More</a>
+                </div>
+                <div class="cluster" aria-hidden="false">
+                    <span class="blob c1"></span>
+                    <span class="blob c2"></span>
+                    <span class="blob c3"></span>
+                    <p class="stat s1"><strong>600+</strong><span>Skilled and motivate staff</span></p>
+                    <p class="stat s2"><strong>1750+</strong><span>Successful projects</span></p>
+                    <p class="stat s3"><strong>43</strong><span>Offices in worldwide</span></p>
+                    <p class="stat s4"><strong>700+</strong><span>Client worldwide</span></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="pricing" id="pricing">
+            <div class="wrap">
+                <h2>Simple plans hosted in the cloud</h2>
+                <div class="plans">
+                    <article class="plan">
+                        <h3>Free</h3>
+                        <p class="price">USD 0</p>
+                        <p class="fine">per user/month<br>2 users</p>
+                        <a class="btn btn-line" href="#signup">Get Started</a>
+                        <p class="note">Free forever<br>No obligation<br><a href="#signup">Learn more</a></p>
+                    </article>
+                    <article class="plan">
+                        <h3>Standard</h3>
+                        <p class="price">USD 7</p>
+                        <p class="fine">per user/month<br>1-5 users</p>
+                        <a class="btn btn-line" href="#signup">Go Pro</a>
+                        <p class="note">Free for 7 days<br>No credit card needed<br><a href="#signup">Learn more</a></p>
+                    </article>
+                    <article class="plan">
+                        <h3>Premium</h3>
+                        <p class="price">USD 14</p>
+                        <p class="fine">per user/month<br>up to 2 users</p>
+                        <a class="btn btn-line" href="#signup">Start trial</a>
+                        <p class="note">Free for 7 days<br>No credit card needed<br><a href="#signup">Learn more</a></p>
+                    </article>
+                </div>
+                <p class="team-note"><strong>101+ users ?</strong> We offer discounts for large teams! <a href="#contact">Calculate your price</a></p>
+            </div>
+        </section>
+
+        <section class="loved" id="signup">
+            <div class="wrap">
+                <h2>Loved by businesses, and individuals</h2>
+                <div class="quotes">
+                    <article class="quote">
+                        <p class="stars" aria-label="5 stars">★★★★★</p>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore.</p>
+                        <div class="person">
+                            <span class="avatar" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="3"/><path d="M5 19c1.5-3 3.8-4.5 7-4.5S17.5 16 19 19"/></svg>
+                            </span>
+                            <div><strong>Natalie Hernandez</strong><span>CEO @Stacksy</span></div>
+                        </div>
+                    </article>
+                    <article class="quote">
+                        <p class="stars" aria-label="5 stars">★★★★★</p>
+                        <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                        <div class="person">
+                            <span class="avatar" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="3"/><path d="M5 19c1.5-3 3.8-4.5 7-4.5S17.5 16 19 19"/></svg>
+                            </span>
+                            <div><strong>Natalie Hernandez</strong><span>CEO @Stacksy</span></div>
+                        </div>
+                    </article>
+                    <article class="quote">
+                        <p class="stars" aria-label="5 stars">★★★★★</p>
+                        <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+                        <div class="person">
+                            <span class="avatar" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="3"/><path d="M5 19c1.5-3 3.8-4.5 7-4.5S17.5 16 19 19"/></svg>
+                            </span>
+                            <div><strong>Natalie Hernandez</strong><span>CEO @Stacksy</span></div>
+                        </div>
+                    </article>
+                </div>
+                <div class="logo-row" aria-label="Clients">
+                    <span>airbnb</span>
+                    <span>slack</span>
+                    <span>adobe</span>
+                    <span>ebay</span>
+                    <span>UBER</span>
+                    <span>Microsoft</span>
+                    <p class="callout">Give us a Call 1-888-498-9240 and we can set you up, or check our pricing plans</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta" id="contact">
+            <span class="blob d1"></span>
+            <span class="blob d2"></span>
+            <span class="blob d3"></span>
+            <span class="blob d4"></span>
+            <span class="blob d5"></span>
+            <span class="blob d6"></span>
+            <div class="wrap cta-inner">
+                <h2>Start design explore today</h2>
+                <p class="muted">Cap table cleanup you've got marvelous design.</p>
+                <a class="btn btn-line" href="#signup">Start now</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap foot">
+            <p>© All Rights Reserved. Your Website Design</p>
+            <p>Website Builder by Microweber</p>
+        </div>
+    </footer>
+</body>
+</html>
