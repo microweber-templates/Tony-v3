@@ -32,18 +32,13 @@
                     <p class="muted">We are a specialist agency in manufacturing design for personal and corporate brands</p>
                     <a class="btn btn-black" href="#signup">Get Started</a>
                 </div>
-                <div class="ring" aria-hidden="true">
-                    <span class="blob b1"></span>
-                    <span class="blob b2"></span>
-                    <span class="blob b3"></span>
-                    <span class="blob b4"></span>
-                    <span class="blob b5"></span>
-                    <span class="blob b6"></span>
+                <div class="ring">
+                    <img class="flower" src="{{ template_asset('img/flower.png') }}" alt="Quartered color flower">
                     <div class="idea-card">
-                        <article>UX Design</article>
-                        <article>UI Design</article>
-                        <article>Custom Cloud</article>
-                        <article>Brounding</article>
+                        <article><img src="{{ template_asset('img/icon-ux.png') }}" alt=""><span>UX Design</span></article>
+                        <article><img src="{{ template_asset('img/icon-ui.png') }}" alt=""><span>UI Design</span></article>
+                        <article><img src="{{ template_asset('img/icon-cloud.png') }}" alt=""><span>Custom Cloud</span></article>
+                        <article><img src="{{ template_asset('img/icon-brand.png') }}" alt=""><span>Brounding</span></article>
                     </div>
                 </div>
             </div>
@@ -54,17 +49,17 @@
                 <h2>We can help you from design to production.</h2>
                 <div class="steps">
                     <article class="step">
-                        <div class="mark mark-a" aria-hidden="true">+</div>
+                        <div class="mark" aria-hidden="true"><img src="{{ template_asset('img/shape-explore.png') }}" alt=""></div>
                         <h3>Explore</h3>
                         <p>We shape brands through exploration and investigation, applying in-depth research challange assumptions at turn.</p>
                     </article>
                     <article class="step">
-                        <div class="mark mark-b" aria-hidden="true">+</div>
+                        <div class="mark" aria-hidden="true"><img src="{{ template_asset('img/shape-design.png') }}" alt=""></div>
                         <h3>Design</h3>
                         <p>Our design approach is to simplyfy. We embrace the joy that comes from making something easy.</p>
                     </article>
                     <article class="step">
-                        <div class="mark mark-c" aria-hidden="true">+</div>
+                        <div class="mark" aria-hidden="true"><img src="{{ template_asset('img/shape-build.png') }}" alt=""></div>
                         <h3>Build</h3>
                         <p>Usng the latest technologies, we build with efficiency and skill, creating flexible solutions that grow.</p>
                     </article>
@@ -130,9 +125,7 @@
                         <p class="stars" aria-label="5 stars">★★★★★</p>
                         <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore.</p>
                         <div class="person">
-                            <span class="avatar" aria-hidden="true">
-                                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="3"/><path d="M5 19c1.5-3 3.8-4.5 7-4.5S17.5 16 19 19"/></svg>
-                            </span>
+                            <img class="avatar" src="{{ template_asset('img/head-1.png') }}" alt="">
                             <div><strong>Natalie Hernandez</strong><span>CEO @Stacksy</span></div>
                         </div>
                     </article>
@@ -140,9 +133,7 @@
                         <p class="stars" aria-label="5 stars">★★★★★</p>
                         <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
                         <div class="person">
-                            <span class="avatar" aria-hidden="true">
-                                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="3"/><path d="M5 19c1.5-3 3.8-4.5 7-4.5S17.5 16 19 19"/></svg>
-                            </span>
+                            <img class="avatar" src="{{ template_asset('img/head-2.png') }}" alt="">
                             <div><strong>Natalie Hernandez</strong><span>CEO @Stacksy</span></div>
                         </div>
                     </article>
@@ -150,36 +141,26 @@
                         <p class="stars" aria-label="5 stars">★★★★★</p>
                         <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
                         <div class="person">
-                            <span class="avatar" aria-hidden="true">
-                                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="3"/><path d="M5 19c1.5-3 3.8-4.5 7-4.5S17.5 16 19 19"/></svg>
-                            </span>
+                            <img class="avatar" src="{{ template_asset('img/head-3.png') }}" alt="">
                             <div><strong>Natalie Hernandez</strong><span>CEO @Stacksy</span></div>
                         </div>
                     </article>
                 </div>
                 <div class="logo-row" aria-label="Clients">
-                    <span>airbnb</span>
-                    <span>slack</span>
-                    <span>adobe</span>
-                    <span>ebay</span>
-                    <span>UBER</span>
-                    <span>Microsoft</span>
+                    <img src="{{ template_asset('img/logo-airbnb.png') }}" alt="airbnb">
+                    <img src="{{ template_asset('img/logo-cisco.png') }}" alt="cisco">
+                    <img src="{{ template_asset('img/logo-ebay.png') }}" alt="ebay">
+                    <img src="{{ template_asset('img/logo-uber.png') }}" alt="UBER">
+                    <img src="{{ template_asset('img/logo-microsoft.png') }}" alt="Microsoft">
                     <p class="callout">Give us a Call 1-888-498-9240 and we can set you up, or check our pricing plans</p>
                 </div>
             </div>
         </section>
 
         <section class="cta" id="contact">
-            <span class="blob d1"></span>
-            <span class="blob d2"></span>
-            <span class="blob d3"></span>
-            <span class="blob d4"></span>
-            <span class="blob d5"></span>
-            <span class="blob d6"></span>
+            <img class="cta-shapes" src="{{ template_asset('img/cta-shapes.png') }}" alt="">
             <div class="wrap cta-inner">
                 <h2>Start design explore today</h2>
-                <p class="muted">Cap table cleanup you've got marvelous design.</p>
-                <a class="btn btn-line" href="#signup">Start now</a>
             </div>
         </section>
     </main>
