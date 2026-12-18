@@ -19,6 +19,7 @@
                 <a href="#contact">Contact</a>
                 <a href="#signup">Sign Up</a>
             </nav>
+            <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false"><span></span></button>
             <a class="btn btn-black" href="#pricing">Get Pro</a>
         </div>
     </header>
@@ -46,7 +47,7 @@
 
         <section class="help" id="futures">
             <div class="wrap">
-                <h2>We can help you from design to production.</h2>
+                <h2 class="two-line">We can help you from design to production.</h2>
                 <div class="steps">
                     <article class="step">
                         <div class="mark" aria-hidden="true"><img src="{{ template_asset('img/shape-explore.png') }}" alt=""></div>
@@ -119,7 +120,7 @@
 
         <section class="loved" id="signup">
             <div class="wrap">
-                <h2>Loved by businesses, and individuals</h2>
+                <h2 class="two-line loved-title">Loved by businesses, and individuals</h2>
                 <div class="quotes">
                     <article class="quote">
                         <p class="stars" aria-label="5 stars">★★★★★</p>
@@ -160,7 +161,11 @@
         <section class="cta" id="contact">
             <img class="cta-shapes" src="{{ template_asset('img/cta-shapes.png') }}" alt="">
             <div class="wrap cta-inner">
-                <h2>Start design explore today</h2>
+                <div class="cta-copy">
+                    <h2>Start design explore today</h2>
+                    <p>Cap table cleanup you've got marvelous design.</p>
+                    <a class="btn btn-line" href="#signup">Start now</a>
+                </div>
             </div>
         </section>
     </main>
@@ -171,5 +176,12 @@
             <p>Website Builder by Microweber</p>
         </div>
     </footer>
+    <script>
+        document.querySelector('.nav-toggle').addEventListener('click', function () {
+            var nav = document.querySelector('.nav');
+            var open = nav.classList.toggle('open');
+            this.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+    </script>
 </body>
 </html>
