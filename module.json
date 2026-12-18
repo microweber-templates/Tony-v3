@@ -1,0 +1,11 @@
+{
+    "name": "Tony",
+    "alias": "tony",
+    "description": "Tony — a thin child of the Base template.",
+    "keywords": [],
+    "priority": 100,
+    "providers": [
+        "Templates\\Tony\\Providers\\TonyTemplateServiceProvider"
+    ],
+    "files": []
+}
