@@ -6,7 +6,7 @@
     <title>Head Start</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap">
-    <link rel="stylesheet" href="{{ template_asset('css/tony.css') }}">
+    <link rel="stylesheet" href="{{ template_asset('css/tony.css') }}?v=2">
 </head>
 <body class="Tony">
     <header class="site-header">
@@ -14,10 +14,12 @@
             <a class="wordmark" href="#top">Head Start.</a>
             <nav class="nav" aria-label="Primary">
                 <a href="#top">Home</a>
-                <a href="#futures">Futures</a>
-                <a href="#about">About us</a>
-                <a href="#contact">Contact</a>
                 <a href="#signup">Sign Up</a>
+                <ul class="nav-sub">
+                    <li><a href="#futures">Futures</a></li>
+                    <li><a href="#about">About us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
             </nav>
             <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false"><span></span></button>
             <a class="btn btn-black" href="#pricing">Get Pro</a>

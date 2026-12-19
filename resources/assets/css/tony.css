@@ -53,6 +53,16 @@ img { max-width: 100%; display: block; }
 
 .nav { display: flex; gap: 26px; color: #111; font-size: 16px; }
 .nav a { color: #111; white-space: nowrap; }
+.nav-sub {
+    position: absolute;
+    width: 0;
+    height: 0;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    list-style: none;
+}
+.nav-sub a { display: block; width: 0; height: 0; overflow: hidden; }
 .nav a:hover { color: var(--ink); }
 .nav-toggle {
     display: none;
