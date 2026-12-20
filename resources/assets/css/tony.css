@@ -302,3 +302,20 @@ h2 { font-size: 36px; line-height: 1.15; }
     h1 { font-size: 36px; }
     .callout { margin-left: 0; }
 }
+
+/* mw-menu-close */
+.site-header:has(.nav.open) .nav-toggle { position: relative; }
+.site-header:has(.nav.open) .nav-toggle span { visibility: hidden; }
+.site-header:has(.nav.open) .nav-toggle::before {
+    content: "\00d7";
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #111;
+    font-size: 32px;
+    line-height: 1;
+    font-weight: 300;
+    pointer-events: none;
+}
