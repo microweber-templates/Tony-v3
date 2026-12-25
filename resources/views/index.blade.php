@@ -41,7 +41,7 @@
                         <article><img src="{{ template_asset('img/icon-ux.png') }}" alt=""><span>UX Design</span></article>
                         <article><img src="{{ template_asset('img/icon-ui.png') }}" alt=""><span>UI Design</span></article>
                         <article><img src="{{ template_asset('img/icon-cloud.png') }}" alt=""><span>Custom Cloud</span></article>
-                        <article><img src="{{ template_asset('img/icon-brand.png') }}" alt=""><span>Brounding</span></article>
+                        <article><img src="{{ template_asset('img/icon-brand.png') }}" alt=""><span>Branding</span></article>
                     </div>
                 </div>
             </div>
@@ -54,17 +54,17 @@
                     <article class="step">
                         <div class="mark" aria-hidden="true"><img src="{{ template_asset('img/shape-explore.png') }}" alt=""></div>
                         <h3>Explore</h3>
-                        <p>We shape brands through exploration and investigation, applying in-depth research challange assumptions at turn.</p>
+                        <p>We shape brands through exploration and investigation, applying in-depth research to challenge assumptions at every turn.</p>
                     </article>
                     <article class="step">
                         <div class="mark" aria-hidden="true"><img src="{{ template_asset('img/shape-design.png') }}" alt=""></div>
                         <h3>Design</h3>
-                        <p>Our design approach is to simplyfy. We embrace the joy that comes from making something easy.</p>
+                        <p>Our design approach is to simplify. We embrace the joy that comes from making something easy.</p>
                     </article>
                     <article class="step">
                         <div class="mark" aria-hidden="true"><img src="{{ template_asset('img/shape-build.png') }}" alt=""></div>
                         <h3>Build</h3>
-                        <p>Usng the latest technologies, we build with efficiency and skill, creating flexible solutions that grow.</p>
+                        <p>Using the latest technologies, we build with efficiency and skill, creating flexible solutions that grow.</p>
                     </article>
                 </div>
                 <a class="btn btn-line center-btn" href="#signup">Get Started</a>
@@ -82,7 +82,7 @@
                     <span class="blob c1"></span>
                     <span class="blob c2"></span>
                     <span class="blob c3"></span>
-                    <p class="stat s1"><strong>600+</strong><span>Skilled and motivate staff</span></p>
+                    <p class="stat s1"><strong>600+</strong><span>Skilled and motivated staff</span></p>
                     <p class="stat s2"><strong>1750+</strong><span>Successful projects</span></p>
                     <p class="stat s3"><strong>43</strong><span>Offices in worldwide</span></p>
                     <p class="stat s4"><strong>700+</strong><span>Client worldwide</span></p>
@@ -116,7 +116,7 @@
                         <p class="note">Free for 7 days<br>No credit card needed<br><a href="#signup">Learn more</a></p>
                     </article>
                 </div>
-                <p class="team-note"><strong>101+ users ?</strong> We offer discounts for large teams! <a href="#contact">Calculate your price</a></p>
+                <p class="team-note"><strong>101+ users?</strong> We offer discounts for large teams! <a href="#contact">Calculate your price</a></p>
             </div>
         </section>
 
@@ -126,26 +126,26 @@
                 <div class="quotes">
                     <article class="quote">
                         <p class="stars" aria-label="5 stars">★★★★★</p>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore.</p>
+                        <p>They rebuilt our brand from the ground up and the results spoke for themselves — our sign-ups doubled in the first quarter.</p>
                         <div class="person">
-                            <img class="avatar" src="{{ template_asset('img/head-1.png') }}" alt="">
+                            <img class="avatar" src="{{ template_asset('img/head-1.png') }}" alt="Natalie Hernandez">
                             <div><strong>Natalie Hernandez</strong><span>CEO @Stacksy</span></div>
                         </div>
                     </article>
                     <article class="quote">
                         <p class="stars" aria-label="5 stars">★★★★★</p>
-                        <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                        <p>A calm, thoughtful team that actually listens. Every handoff was on time and every detail was considered.</p>
                         <div class="person">
-                            <img class="avatar" src="{{ template_asset('img/head-2.png') }}" alt="">
-                            <div><strong>Natalie Hernandez</strong><span>CEO @Stacksy</span></div>
+                            <img class="avatar" src="{{ template_asset('img/head-2.png') }}" alt="Marcus Lee">
+                            <div><strong>Marcus Lee</strong><span>Founder @Northwind</span></div>
                         </div>
                     </article>
                     <article class="quote">
                         <p class="stars" aria-label="5 stars">★★★★★</p>
-                        <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+                        <p>Worth every penny. The new site is fast, clear, and finally feels like us — we get compliments on it weekly.</p>
                         <div class="person">
-                            <img class="avatar" src="{{ template_asset('img/head-3.png') }}" alt="">
-                            <div><strong>Natalie Hernandez</strong><span>CEO @Stacksy</span></div>
+                            <img class="avatar" src="{{ template_asset('img/head-3.png') }}" alt="Priya Shah">
+                            <div><strong>Priya Shah</strong><span>Director @Lumen</span></div>
                         </div>
                     </article>
                 </div>
